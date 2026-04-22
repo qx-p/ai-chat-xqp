@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+redis
+celery
+python-dotenv
+pydantic-settings
+requests
+python-whois
+dnspython
+slowapi
+passlib[bcrypt]
+python-multipart
+jose[cryptography]
